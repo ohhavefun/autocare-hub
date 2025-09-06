@@ -1,0 +1,276 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f7f7f7;
+}
+
+a {
+  color: #0077c8;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Header */
+.site-header {
+  background-color: #111;
+  color: #fff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.site-nav a {
+  margin-left: 20px;
+  color: #fff;
+  font-weight: 500;
+}
+.site-nav a.active {
+  text-decoration: underline;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, #2b2b2b, #444);
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+.btn.primary {
+  background-color: #0077c8;
+  color: #fff;
+}
+.btn.primary:hover {
+  background-color: #005fa3;
+}
+.btn.secondary {
+  background-color: #fff;
+  color: #0077c8;
+  border: 2px solid #0077c8;
+}
+.btn.secondary:hover {
+  background-color: #f0f8ff;
+}
+
+/* Features */
+.features {
+  background-color: #fff;
+  padding: 60px 0;
+}
+.features h3 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.feature-item {
+  background-color: #f7f7f7;
+  padding: 25px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.feature-item h4 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  color: #0077c8;
+}
+.feature-item p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Blog preview */
+.blog-preview {
+  background-color: #fff;
+  padding: 60px 0;
+}
+.blog-preview h3 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.post-teaser {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+.post-teaser h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #0077c8;
+}
+.post-teaser p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Page content */
+.page-content {
+  padding: 60px 0;
+  background-color: #fff;
+}
+.page-content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.page-content h3 {
+  font-size: 1.4rem;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #0077c8;
+}
+.list {
+  margin-left: 20px;
+  list-style: disc;
+  color: #555;
+}
+.list li {
+  margin-bottom: 8px;
+}
+.price {
+  font-size: 1.5rem;
+  color: #0077c8;
+  font-weight: bold;
+}
+.note {
+  font-size: 0.8rem;
+  color: #999;
+  margin-top: 10px;
+}
+
+/* Pricing table */
+.pricing-table {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.pricing-option {
+  flex: 1 1 250px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+.pricing-option h4 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+.pricing-option .price {
+  font-size: 2rem;
+  color: #0077c8;
+  margin-bottom: 10px;
+}
+.pricing-option .details {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Blog page */
+.blog-page h2 {
+  margin-bottom: 30px;
+}
+.blog-post {
+  margin-bottom: 50px;
+}
+.blog-post h3 {
+  color: #0077c8;
+  margin-bottom: 10px;
+}
+.blog-post p {
+  font-size: 0.97rem;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #111;
+  color: #ddd;
+  padding: 20px 0;
+  text-align: center;
+}
+.footer-container p {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+  .site-nav a {
+    margin-left: 10px;
+    font-size: 0.9rem;
+  }
+  .hero-content h2 {
+    font-size: 1.6rem;
+  }
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+  .pricing-option .price {
+    font-size: 1.6rem;
+  }
+}
